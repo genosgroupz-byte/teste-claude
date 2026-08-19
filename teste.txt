@@ -1,0 +1,7 @@
+Arquivo de teste
+================
+
+Criado pelo Claude Code em 2026-08-19 para verificar que a integracao
+com o repositorio esta funcionando.
+
+Se voce esta lendo isso no GitHub, esta tudo certo. :)
